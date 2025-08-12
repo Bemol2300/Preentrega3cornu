@@ -1,0 +1,96 @@
+@charset "UTF-8";
+/* Fondo general y fuente básica */
+body {
+  font-family: sans-serif;
+  background-color: #e0f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezado */
+header {
+  background-color: #0288d1;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+header nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+header nav li {
+  display: inline-block;
+  margin: 0 10px;
+}
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+header nav a:hover {
+  text-decoration: underline;
+  color: #ffeb3b;
+  transform: scale(1.1);
+}
+
+/* Contenido principal */
+main {
+  padding: 20px;
+}
+
+/* Cada vehículo */
+.auto,
+section article {
+  background-color: white;
+  padding: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+.auto:hover,
+section article:hover {
+  transform: scale(1.02);
+}
+
+/* Imágenes de vehículos */
+img {
+  max-width: 100%;
+  width: 300px;
+  display: block;
+  margin: 10px 0;
+}
+
+/* Formulario */
+form {
+  background-color: white;
+  padding: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+form label {
+  display: block;
+  margin-top: 10px;
+}
+form input,
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+form input[type=submit] {
+  background-color: #0288d1;
+  color: white;
+  border: none;
+  margin-top: 15px;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+form input[type=submit]:hover {
+  background-color: #0277bd;
+  transform: scale(1.05);
+}
+
+/*# sourceMappingURL=estilos.css.map */
